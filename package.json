@@ -1,0 +1,28 @@
+{
+  "name": "cypress-pom-framework",
+  "version": "1.0.0",
+  "description": "Cypress Framework with Page Object Model",
+  "main": "index.js",
+  "scripts": {
+    "cy:open:test": "cross-env CYPRESS_ENV=test npx cypress open",
+    "cy:run:test": "cross-env CYPRESS_ENV=test npx cypress run",
+    "cy:test:smoke": "cross-env CYPRESS_ENV=test npx cypress run --env grepTags=@smoke",
+    "cy:test:reg": "cross-env CYPRESS_ENV=test npx cypress run --env grepTags=@regression"
+  },
+  "keywords": [
+    "cypress",
+    "e2e",
+    "testing",
+    "page-object-model"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "cypress": "^15.10.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.4",
+    "git": "^0.1.5"
+  }
+}
